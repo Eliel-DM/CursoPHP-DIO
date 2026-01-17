@@ -1,34 +1,44 @@
-# 📘 Curso PHP - DIO
+# 🐘 Formação PHP Developer
 
-Repositório com exercícios e exemplos práticos desenvolvidos durante o curso de **PHP** na [Digital Innovation One (DIO)](https://www.dio.me/).  
-Os códigos abordam conceitos básicos e intermediários da linguagem.
+Este repositório contém anotações, exercícios e projetos desenvolvidos durante a trilha de **Desenvolvimento PHP**. O objetivo é dominar desde os fundamentos da linguagem até a construção de APIs robustas com Laravel.
 
----
+## 🛠️ Tecnologias e Ferramentas
 
-## 📂 Estrutura do Repositório
-
-- 🐘 **[HelloWorld](./HelloWorld)**  
-  Introdução ao PHP com o clássico **Hello World** e primeiros comandos.
-
-- 🔢 **[Var&EstruturasCondicionais](./Var&EstruturasCondicionais)**  
-  Exemplos de uso de variáveis, operadores e estruturas condicionais (`if`, `else`, `elseif`, `switch`).
-
-- 🔁 **[EstruturasDeRepetição](./EstruturasDeRepetição)**  
-  Exercícios com laços de repetição (`for`, `while`, `do...while`, `foreach`).
-
-- 🛠️ **[Debug&Exceptions](./Debug&Exceptions)**  
-  Prática de tratamento de erros e exceções em PHP, incluindo blocos `try/catch` e debug de código.
-
-- 📦 **[Composer](./Composer)**
-  Estudo sobre o gerenciador de pacotes do PHP, suas operações básicas e a identificação de dependências via Packagist.
+* **Linguagem:** PHP 8+
+* **Framework:** Laravel
+* **Gerenciador de Dependências:** Composer
+* **Conceitos:** POO, REST APIs, Clean Code, Tratamento de Exceções.
 
 ---
 
-#### toglle_xampp.hs - Iniciar e parar o Xampp
+## 📚 Grade Curricular e Progresso
 
-## 🚀 Tecnologias Utilizadas
+### 🟢 Módulo 1: Fundamentos de Desenvolvimento de Software com PHP
+*Foco na introdução ao ecossistema, lógica de programação e sintaxe básica.*
 
-- PHP 8.x
-- Git & GitHub
+- [x] Introdução ao Desenvolvimento Moderno de Software
+- [x] Introdução à Programação e Pensamento Computacional
+- [x] Introdução ao Ecossistema e Documentação PHP
+- [x] Tipos de Variáveis em PHP
+- [x] Estruturas Condicionais e de Repetição em PHP
+
+### 🟢 Módulo 2: Tratamento de Exceções e POO
+*Aprofundamento em paradigmas de orientação a objetos, depuração e gerenciamento de pacotes.*
+
+- [x] Debug e Tratamento de Exceções em PHP
+- [x] Gerenciamento de Pacotes em PHP com Composer
+- [x] Programação Orientada a Objetos com PHP
+- [x] **Desafio de Código:** Formação PHP - Desafios Intermediários
+
+
+### OBS: Pausa para aprofundar nas bases do PHP para depois seguir com o Laravel.
+
+### 🟡 Módulo 3: Boas Práticas e APIs com Laravel
+*Desenvolvimento avançado, arquitetura de APIs e framework Laravel.*
+
+- [ ] Orientação a Objetos, Exceções e Banco de Dados com PHP
+- [ ] Introdução a APIs e REST com PHP
+- [ ] Desenvolvimento Avançado em PHP
+- [ ] **Desafio de Projeto:** Laravel: Construindo uma API do Zero
 
 ---
